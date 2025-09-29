@@ -1,13 +1,9 @@
 from collections import defaultdict
-
 import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
-
-
 from src.embedding import Embedding
 from src.trie import Trie
 from src.preprocessing_data import PreprocessingData
-from src.recommendation_system import RecommendationSystem
 
 
 def recommend(query_genres, tfidf_matrix, title_to_index, top_k=10):
